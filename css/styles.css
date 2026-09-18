@@ -76,8 +76,8 @@ img {
 @media (max-width: 650px)
 {
   img { 
-  height:400px;
-  width: 400px;
+  height: 23rem;
+  width: 23rem;
   justify-content: center;
 }
 }
